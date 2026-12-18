@@ -1,0 +1,56 @@
+{
+  "high_risk_example": {
+    "row": 0,
+    "risk": 1.0,
+    "alert": true,
+    "top_drivers": [
+      {
+        "feature": "Tuition fees up to date",
+        "shap": 1.998654552069939
+      },
+      {
+        "feature": "Curricular units 2nd sem (approved)",
+        "shap": 1.4424047148210755
+      },
+      {
+        "feature": "Curricular units 1st sem (approved)",
+        "shap": 0.8194485573208699
+      },
+      {
+        "feature": "Age at enrollment",
+        "shap": 0.5497206540351587
+      },
+      {
+        "feature": "Curricular units 2nd sem (grade)",
+        "shap": 0.4631287024671761
+      }
+    ]
+  },
+  "low_risk_example": {
+    "row": 2,
+    "risk": 0.0,
+    "alert": false,
+    "top_drivers": [
+      {
+        "feature": "Mother's occupation",
+        "shap": -1.3650017719815146
+      },
+      {
+        "feature": "Father's occupation",
+        "shap": -0.7059543591695868
+      },
+      {
+        "feature": "Debtor",
+        "shap": 0.45461306791566186
+      },
+      {
+        "feature": "Tuition fees up to date",
+        "shap": -0.37381874273102406
+      },
+      {
+        "feature": "Curricular units 1st sem (approved)",
+        "shap": -0.3466121550925042
+      }
+    ]
+  }
+}

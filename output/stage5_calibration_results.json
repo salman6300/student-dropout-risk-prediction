@@ -1,0 +1,7 @@
+{
+  "winning_model": "CatBoost",
+  "winning_horizon": "H2",
+  "brier_raw": 0.08115633963233947,
+  "brier_platt": 0.08332548541697836,
+  "brier_isotonic": 0.08100329692862264
+}

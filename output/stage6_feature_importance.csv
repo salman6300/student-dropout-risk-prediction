@@ -1,0 +1,37 @@
+feature,mean_abs_shap
+Curricular units 2nd sem (approved),0.9308736189921599
+Tuition fees up to date,0.5215883306953362
+Curricular units 1st sem (approved),0.4594142143029913
+Curricular units 2nd sem (grade),0.3071116412975824
+Course,0.24956622380856783
+Age at enrollment,0.22152565080585848
+Gender,0.1538476854428399
+Debtor,0.14224751533750424
+Unemployment rate,0.13043140872802655
+Curricular units 2nd sem (enrolled),0.12507599006521006
+Scholarship holder,0.11720384971901555
+Curricular units 2nd sem (evaluations),0.1123085764104909
+Mother's occupation,0.10485076016933897
+Father's qualification,0.10054530630557698
+Admission grade,0.09584694041550264
+Mother's qualification,0.09473990784853069
+Father's occupation,0.09242385521544129
+Application mode,0.08461246419246443
+Previous qualification (grade),0.06956124853229902
+GDP,0.06613101159798658
+Curricular units 2nd sem (credited),0.0583767082397713
+Curricular units 1st sem (grade),0.05780971796157804
+Application order,0.0470210491794603
+Displaced,0.041775410697840465
+Curricular units 1st sem (enrolled),0.04148677087870212
+Curricular units 1st sem (evaluations),0.03691606091588047
+Curricular units 1st sem (credited),0.028856911948133047
+Inflation rate,0.027693494981845784
+Curricular units 1st sem (without evaluations),0.014850016033314626
+Previous qualification,0.01308366137444258
+Marital status,0.010892468706555868
+Curricular units 2nd sem (without evaluations),0.007803118627699784
+Nacionality,0.00673413928011949
+Educational special needs,0.001102038929440048
+Daytime/evening attendance,0.0
+International,0.0
